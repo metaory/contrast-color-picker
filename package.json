@@ -1,0 +1,39 @@
+{
+  "name": "color-picker-2d",
+  "description": "Drop-in <input type=\"color\"> replacement with visual contrast guides",
+  "version": "1.0.0",
+  "type": "module",
+  "keywords": [
+    "color-picker",
+    "web-component",
+    "accessibility",
+    "wcag",
+    "contrast",
+    "canvas",
+    "drop-in-replacement",
+    "framework-agnostic"
+  ],
+  "author": "metaory",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/metaory/color-picker-2d.git"
+  },
+  "homepage": "https://metaory.github.io/color-picker-2d",
+  "bugs": {
+    "url": "https://github.com/metaory/color-picker-2d/issues"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "vite": "^7.1.7"
+  }
+}
