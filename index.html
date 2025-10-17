@@ -40,15 +40,21 @@
       <div>
         <h1>contrast-color-picker</h1>
         <p>Web component color picker with WCAG contrast guides. Drop-in replacement for <code>&lt;input type="color"&gt;</code> with visual contrast indicators.</p>
-        <!--
-        <h2>Basic Usage</h2>
-        <p>Just like a native color input with smart positioning:</p>
-        -->
-        <contrast-color-picker value="#3498db"></contrast-color-picker>
-
-        <h2>With Reference Color</h2>
-        <p>Specify background color for contrast calculation:</p>
-        <contrast-color-picker value="#ff5733" reference="#4411ee"></contrast-color-picker>
+        
+        <h2>Usage</h2>
+        <p>Click swatch to open picker. Click reference area to change background. Plus signs = acceptable contrast.</p>
+        <p><code>&lt;contrast-color-picker value="#3498db" reference="#ffffff"&gt;&lt;/contrast-color-picker&gt;</code></p>
+        
+        <div style="display: flex; gap: 2rem; justify-content: center; align-items: flex-start; flex-wrap: wrap;">
+          <div style="flex: 1; min-width: 300px; text-align: center;">
+            <h3>Basic</h3>
+            <contrast-color-picker value="#3498db"></contrast-color-picker>
+          </div>
+          <div style="flex: 1; min-width: 300px; text-align: center;">
+            <h3>With Reference Color</h3>
+            <contrast-color-picker value="#ff5733" reference="#4411ee"></contrast-color-picker>
+          </div>
+        </div>
 
         <!--
         <h2>Form Integration</h2>

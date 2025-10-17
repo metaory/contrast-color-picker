@@ -13,7 +13,7 @@
     "drop-in-replacement",
     "framework-agnostic"
   ],
-  "author": "metaory",
+  "author": "metaory <metaory@gmail.com>",
   "license": "MIT",
   "repository": {
     "type": "git",

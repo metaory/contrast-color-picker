@@ -1,5 +1,5 @@
 <div align="center">
-  <img valign="middle" src="public/favicon.svg" alt="2d" width="100" />
+  <img valign="middle" src="public/logo.png" alt="2d" width="100" />
   <br>
   <b> contrast-color-picker </b>
   <br>
