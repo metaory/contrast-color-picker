@@ -1,4 +1,3 @@
-import '/src/demo.css'
 import { ColorContrastPicker } from '/lib/index.js'
 
 // Ensure the component is registered

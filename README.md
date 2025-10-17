@@ -10,6 +10,7 @@
     <br>
     Drop-in replacement for <kbd>input type=color</kbd>
   </p>
+  <img valign="middle" src="public/screenshot.png" alt="2d" width="50%" />
 </div>
 
 

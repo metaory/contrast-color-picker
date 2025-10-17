@@ -4,61 +4,67 @@
     <meta charset="UTF-8" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    
+
     <!-- Primary Meta Tags -->
     <title>contrast-color-picker - Drop-in Color Input Replacement</title>
     <meta name="title" content="contrast-color-picker - Drop-in Color Input Replacement" />
-    <meta name="description" content="Modern, framework-agnostic web component color picker with visual contrast guides on canvas 2D. A drop-in replacement for native color inputs with WCAG compliance." />
+    <meta name="description" content="Web component color picker with WCAG contrast guides" />
     <meta name="keywords" content="color-picker, web-component, accessibility, wcag, contrast, canvas, drop-in-replacement, framework-agnostic" />
     <meta name="author" content="metaory" />
-    
+
     <!-- Open Graph / Facebook -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://metaory.github.io/contrast-color-picker/" />
     <meta property="og:title" content="contrast-color-picker - Drop-in Color Input Replacement" />
-    <meta property="og:description" content="Modern, framework-agnostic web component color picker with visual contrast guides on canvas 2D. A drop-in replacement for native color inputs with WCAG compliance." />
-    <meta property="og:image" content="https://metaory.github.io/contrast-color-picker/og-image.png" />
-    
+    <meta property="og:description" content="Web component color picker with WCAG contrast guides" />
+    <meta property="og:image" content="https://metaory.github.io/contrast-color-picker/screenshot.png" />
+
     <!-- Twitter -->
     <meta property="twitter:card" content="summary_large_image" />
     <meta property="twitter:url" content="https://metaory.github.io/contrast-color-picker/" />
     <meta property="twitter:title" content="contrast-color-picker - Drop-in Color Input Replacement" />
-    <meta property="twitter:description" content="Modern, framework-agnostic web component color picker with visual contrast guides on canvas 2D. A drop-in replacement for native color inputs with WCAG compliance." />
-    <meta property="twitter:image" content="https://metaory.github.io/contrast-color-picker/og-image.png" />
-    
+    <meta property="twitter:description" content="Web component color picker with WCAG contrast guides" />
+    <meta property="twitter:image" content="https://metaory.github.io/contrast-color-picker/screenshot.png" />
+
     <!-- Theme Color -->
     <meta name="theme-color" content="#ff9988" />
+    
+    <!-- Demo Styles -->
+    <link rel="stylesheet" href="/src/demo.css" />
   </head>
   <body>
+    <a href="https://github.com/metaory/contrast-color-picker" target="_blank" rel="noopener" class="github-link">
+      <img src="/github.svg" alt="GitHub" class="github-icon">
+    </a>
     <div id="app">
       <div>
         <h1>contrast-color-picker</h1>
-        <p>Modern, framework-agnostic web component color picker with visual contrast guides on canvas 2D. Drop-in replacement for <code>&lt;input type="color"&gt;</code> with WCAG compliance. Uses native popover API for perfect positioning. Plus signs mark colors with ACCEPTABLE contrast. Blue = AA (4.5:1), Green = AAA (7:1).</p>
-        <!-- 
+        <p>Web component color picker with WCAG contrast guides. Drop-in replacement for <code>&lt;input type="color"&gt;</code> with visual contrast indicators.</p>
+        <!--
         <h2>Basic Usage</h2>
         <p>Just like a native color input with smart positioning:</p>
         -->
-        <contrast-color-picker value="#3498db"></contrast-color-picker> 
-        
+        <contrast-color-picker value="#3498db"></contrast-color-picker>
+
         <h2>With Reference Color</h2>
         <p>Specify background color for contrast calculation:</p>
         <contrast-color-picker value="#ff5733" reference="#4411ee"></contrast-color-picker>
-        
+
         <!--
         <h2>Form Integration</h2>
         <p>Works seamlessly in forms:</p>
         <form onsubmit="event.preventDefault(); alert('Form submitted with color: ' + document.getElementById('form-color').value)">
           <label>
-            Theme Color: <contrast-color-picker 
+            Theme Color: <contrast-color-picker
               id="form-color"
               name="themeColor"
-              value="#00ff00" 
+              value="#00ff00"
               reference="#ffffff">
             </contrast-color-picker>
           </label>
           <button type="submit">Submit</button>
         </form>
-        
+
         <h2>Smart Positioning</h2>
         <p>Native popover API handles positioning automatically:</p>
         <div style="display: flex; gap: 1rem; flex-wrap: wrap; justify-content: space-between;">
