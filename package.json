@@ -1,7 +1,7 @@
 {
-  "name": "color-picker-2d",
-  "description": "Drop-in <input type=\"color\"> replacement with visual contrast guides",
-  "version": "1.0.0",
+  "name": "contrast-color-picker",
+  "description": "Drop-in input type=color replacement with visual contrast guides",
+  "version": "1.0.1-0",
   "type": "module",
   "keywords": [
     "color-picker",
@@ -17,15 +17,16 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/metaory/color-picker-2d.git"
+    "url": "https://github.com/metaory/contrast-color-picker.git"
   },
-  "homepage": "https://metaory.github.io/color-picker-2d",
+  "homepage": "https://metaory.github.io/contrast-color-picker",
   "bugs": {
-    "url": "https://github.com/metaory/color-picker-2d/issues"
+    "url": "https://github.com/metaory/contrast-color-picker/issues"
   },
+  "main": "./lib/index.js",
+  "exports": "./lib/index.js",
   "files": [
-    "dist",
-    "src",
+    "lib",
     "README.md"
   ],
   "scripts": {

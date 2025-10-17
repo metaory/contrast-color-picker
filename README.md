@@ -1,91 +1,58 @@
-# color-picker-2d
+<div align="center">
+  <img valign="middle" src="public/favicon.svg" alt="2d" width="100" />
+  <br>
+  <b> contrast-color-picker </b>
+  <br>
+  <p>
+    <img src="https://img.shields.io/badge/status-WIP-orange?style=flat-square" alt="Work In Progress" />
+    <br>
+    Web component color picker with WCAG contrast guides
+    <br>
+    Drop-in replacement for <kbd>input type=color</kbd>
+  </p>
+</div>
 
-> Drop-in `<input type="color">` replacement with visual contrast guides
 
-Modern, framework-agnostic web component color picker with visual contrast guides on canvas 2D. A drop-in replacement for native color inputs that provides real-time WCAG compliance feedback through an intuitive 2D canvas interface.
-
-## Features
-
-- ✅ **Drop-in replacement** for `<input type="color">`
-- ✅ **Framework-agnostic** web component
-- ✅ **2D canvas-based** color selection
-- ✅ **Visual contrast guides** and WCAG compliance
-- ✅ **Native popover API** for perfect positioning
-- ✅ **Zero dependencies**
-- ✅ **Accessibility compliant**
-
-## Installation
+## Install
 
 ```bash
-npm install color-picker-2d
+npm install contrast-color-picker
 ```
 
 ## Usage
 
-### Basic Usage
-
 ```html
-<color-contrast-picker value="#3498db"></color-contrast-picker>
-```
+<!-- Basic -->
+<contrast-color-picker value="#3498db"></contrast-color-picker>
 
-### With Reference Color
+<!-- With reference color -->
+<contrast-color-picker value="#ff5733" reference="#000000"></contrast-color-picker>
 
-```html
-<color-contrast-picker value="#ff5733" reference="#000000"></color-contrast-picker>
-```
-
-### Form Integration
-
-```html
+<!-- Form integration -->
 <form>
-  <label>
-    Theme Color: 
-    <color-contrast-picker 
-      id="form-color"
-      name="themeColor"
-      value="#00ff00" 
-      reference="#ffffff">
-    </color-contrast-picker>
-  </label>
-  <button type="submit">Submit</button>
+  <contrast-color-picker name="theme" value="#00ff00" reference="#ffffff"></contrast-color-picker>
 </form>
 ```
 
 ## API
 
-### Attributes
+**Attributes:** `value`, `reference`, `name`, `disabled`  
+**Events:** `colorchange`, `input`, `change`  
+**Properties:** `value`, `name`, `disabled`
 
-- `value` - Initial color value (hex format)
-- `reference` - Background color for contrast calculation
-- `name` - Form field name
-- `disabled` - Disable the picker
+## Features
 
-### Events
-
-- `colorchange` - Fired when color changes
-- `input` - Standard input event (bubbles)
-- `change` - Standard change event (bubbles)
-
-### Properties
-
-- `value` - Get/set the current color value
-- `name` - Get/set the form field name
-- `disabled` - Get/set disabled state
-
-## WCAG Compliance
-
-The picker provides visual feedback for WCAG compliance:
-
-- **Blue markers** = AA compliant (4.5:1 contrast ratio)
-- **Green markers** = AAA compliant (7:1 contrast ratio)
-- **No markers** = Fails WCAG guidelines
+- 2D canvas color selection
+- Real-time WCAG contrast calculation
+- Native eyedropper for reference color
+- Visual contrast guides (blue=AA, green=AAA)
+- Zero dependencies, framework-agnostic
 
 ## Browser Support
 
-- Chrome 114+ (popover API support)
-- Firefox 114+ (popover API support)
-- Safari 17+ (popover API support)
+Chrome 114+, Firefox 114+, Safari 17+ (popover API)
+
 
 ## License
 
-MIT
+[MIT](LICENSE)
